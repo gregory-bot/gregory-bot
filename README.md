@@ -1,6 +1,6 @@
 ## Hi there, I'm Gregory Kipngeno
 
-**Data Scientist/Engineer** combining strong technical expertise with excellent communication skills. I work seamlessly with stakeholders across diverse teams to deliver impactful data solutions.
+**Data Scientist and Engineer** combining strong technical expertise with excellent storytelling skills. I work with stakeholders across diverse teams to deliver impactful data solutions.
 
 A considerable amount of my time is spent on projects that sit at the intersection of data infrastructure and social good.
 
